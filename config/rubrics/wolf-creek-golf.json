@@ -1,0 +1,91 @@
+{
+  "rubric_id": "golf-club-standards",
+  "version": "2026.12-sample",
+  "brand": "BroadPeak Golf Portfolio (sample standards)",
+  "location": {
+    "name": "Wolf Creek Golf Club",
+    "address": "3000 Union Rd SW, Atlanta, GA 30331",
+    "places_query": "Wolf Creek Golf Club, 3000 Union Rd SW, Atlanta, GA 30331"
+  },
+  "disclaimer": "Sample brand standards authored for this proof of concept. A real deployment loads each brand's own standards from config.",
+  "severity_policy": {
+    "critical": {
+      "definition": "Immediate risk of injury, legal/regulatory exposure (health code, ADA, fire), or a guest-facing failure that stops operation.",
+      "deadline_days": 2,
+      "always_requires_human_review": true
+    },
+    "high": {
+      "definition": "Clear breach of a core brand standard that guests will notice, or a safety issue without immediate injury risk.",
+      "deadline_days": 7,
+      "always_requires_human_review": true
+    },
+    "medium": {
+      "definition": "Standard partially met; noticeable but contained, fix within a normal operating cycle.",
+      "deadline_days": 30,
+      "always_requires_human_review": false
+    },
+    "low": {
+      "definition": "Minor or cosmetic gap; good-practice improvement.",
+      "deadline_days": 60,
+      "always_requires_human_review": false
+    }
+  },
+  "categories": [
+    {
+      "id": "course",
+      "name": "Course Conditions",
+      "standards": [
+        { "id": "CRS-01", "text": "Greens are mowed, rolled and free of unrepaired ball marks and disease patches.", "severity_hint": "medium" },
+        { "id": "CRS-02", "text": "Bunkers are raked daily, with adequate sand depth and no standing water 24h after rain.", "severity_hint": "medium" },
+        { "id": "CRS-03", "text": "Tee boxes are level, divots filled, and tee markers/ball washers present and working.", "severity_hint": "low" },
+        { "id": "CRS-04", "text": "Cart paths are free of debris, potholes and trip hazards.", "severity_hint": "high" }
+      ]
+    },
+    {
+      "id": "clubhouse",
+      "name": "Clubhouse & Restroom Cleanliness",
+      "standards": [
+        { "id": "CLB-01", "text": "Restrooms are clean, stocked (soap, paper, towels), and on a documented cleaning log checked at least every 2 hours.", "severity_hint": "medium" },
+        { "id": "CLB-02", "text": "Lobby, locker rooms and floors are clean, dry and free of clutter.", "severity_hint": "medium" },
+        { "id": "CLB-03", "text": "On-course restrooms/comfort stations are clean and stocked.", "severity_hint": "medium" }
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "Safety & Compliance",
+      "standards": [
+        { "id": "SAF-01", "text": "Fire extinguishers are present, accessible and inspected within the last 12 months (tag dated).", "severity_hint": "critical" },
+        { "id": "SAF-02", "text": "Lightning/weather alert procedure is posted and the warning system is tested.", "severity_hint": "high" },
+        { "id": "SAF-03", "text": "First-aid kit and AED are accessible, stocked and checked; staff know their location.", "severity_hint": "critical" },
+        { "id": "SAF-04", "text": "Golf carts are in safe operating condition (brakes, horn, tires); damaged carts are tagged out of service.", "severity_hint": "high" }
+      ]
+    },
+    {
+      "id": "fnb",
+      "name": "Food & Beverage",
+      "standards": [
+        { "id": "FNB-01", "text": "Current health inspection is posted; cold-holding at or below 41°F and hot-holding at or above 135°F.", "severity_hint": "critical" },
+        { "id": "FNB-02", "text": "Food prep and service areas are clean; staff follow glove/hair-restraint procedures.", "severity_hint": "high" },
+        { "id": "FNB-03", "text": "Beverage cart runs on its posted schedule on busy days.", "severity_hint": "low" }
+      ]
+    },
+    {
+      "id": "signage",
+      "name": "Signage & Brand Presentation",
+      "standards": [
+        { "id": "SGN-01", "text": "Entrance and directional signage is present, legible and undamaged.", "severity_hint": "low" },
+        { "id": "SGN-02", "text": "Pricing, tee-time and cancellation policies are posted clearly at the pro shop.", "severity_hint": "medium" },
+        { "id": "SGN-03", "text": "Hole signs and yardage markers are present and accurate.", "severity_hint": "low" }
+      ]
+    },
+    {
+      "id": "service",
+      "name": "Guest Service & Operations",
+      "standards": [
+        { "id": "SVC-01", "text": "Guests are greeted at check-in within 2 minutes; staff are in uniform with name badges.", "severity_hint": "medium" },
+        { "id": "SVC-02", "text": "Tee times run within 10 minutes of schedule; a starter/ranger manages pace of play.", "severity_hint": "medium" },
+        { "id": "SVC-03", "text": "Guest complaints are logged and resolved or escalated within 48 hours.", "severity_hint": "medium" }
+      ]
+    }
+  ]
+}
